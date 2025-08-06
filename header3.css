@@ -1,0 +1,28 @@
+div{
+    display:inline-block;
+    padding:20px;
+    width:20%;
+    margin:20px;
+    border:1px solid;
+
+}
+#id1{
+    background:linear-gradient(135deg,green,yellow);
+}
+#id2{
+    background:linear-gradient(90deg,pink,yellow);
+
+}
+#id3{
+    background:linear-gradient(45deg,navy,blue);
+}
+h1{
+    text-align:center;
+    font-family: 'Times New Roman', Times, serif;
+    color:brown;
+}
+p{
+    text-align:justify;
+    color:white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
